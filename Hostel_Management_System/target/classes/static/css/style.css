@@ -1,0 +1,11 @@
+body { background: #f4f7fb; color: #172b4d; }
+.app-navbar { background: #152b4d; padding: 1rem 0; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.stat-card, .panel { background: #fff; border: 1px solid #e3e9f2; border-radius: 18px; padding: 1.4rem; }
+.panel { padding: 1.7rem; }
+.stat-label { color: #5f6b7a; font-size: .95rem; }
+.stat-icon { color: #1a3a73; font-size: 1.4rem; }
+.stat-value { font-size: 2rem; font-weight: 700; margin-top: .6rem; }
+.calc-box { background: #eaf1fd; border-radius: 12px; padding: .9rem 1.2rem; color: #152b4d; }
+.search-group { max-width: 380px; }
+.response-panel { position: sticky; bottom: 12px; z-index: 20; box-shadow: 0 -4px 20px rgba(21,43,77,.18); border: 2px solid #1a3a73; }
+tr.active-row td { background: #eaf1fd; }

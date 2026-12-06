@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hostel Management - API guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-dark app-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-buildings me-2"></i>Hostel Management</a>
+      <div class="d-flex gap-3">
+        <a class="nav-link text-white-50" href="index.html">Dashboard</a>
+        <a class="nav-link text-white" href="api-guide.html">API guide</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <h1 class="h2 fw-bold mb-1">REST API guide</h1>
+    <p class="text-secondary">Base URL: <code id="baseUrl"></code> &mdash; click <b>Try it</b> to call any endpoint live.</p>
+    <p><span id="backendStatus" class="badge bg-secondary">Checking backend...</span></p>
+
+    <section class="panel mb-4">
+      <div class="table-responsive">
+        <table class="table align-middle mb-0">
+          <thead><tr><th>#</th><th>Method</th><th>Full endpoint URL</th><th>Purpose</th><th style="width:170px">Input</th><th></th></tr></thead>
+          <tbody id="endpointRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel mb-4">
+      <h2 class="h5 fw-bold">Request body (used by POST and PUT)</h2>
+      <textarea id="bodyInput" class="form-control font-monospace" rows="8"></textarea>
+      <p class="mb-0 mt-2 text-secondary small"><code>pendingFees</code> is calculated by the server (totalFees - feesPaid). Date format: yyyy-MM-dd.</p>
+    </section>
+
+    <section class="panel response-panel">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h2 class="h5 fw-bold mb-0">Response</h2>
+        <span id="respStatus" class="badge bg-secondary">No request yet</span>
+      </div>
+      <div id="respUrl" class="small text-secondary mb-2 font-monospace"></div>
+      <pre id="respBody" class="bg-light p-3 rounded mb-0" style="min-height:80px;max-height:28vh;overflow:auto"></pre>
+    </section>
+  </main>
+
+  <script src="js/api-guide.js"></script>
+</body>
+</html>
