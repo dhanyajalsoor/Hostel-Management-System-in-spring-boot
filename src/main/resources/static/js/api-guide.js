@@ -1,8 +1,9 @@
 /* API guide: lists every endpoint with its full URL and a working "Try it" button */
-const API_ORIGIN = (typeof window.HOSTEL_API_BASE === 'string')
-  ? window.HOSTEL_API_BASE
-  : ((location.protocol.startsWith('http') && location.port === '8080') ? location.origin : 'http://localhost:8080');
+const API_ORIGIN =
+  'https://hostel-management-system-in-spring-boot-production.up.railway.app';
+
 const BASE_PATH = '/api/v1/hostel-students';
+
 const FULL_BASE = API_ORIGIN + BASE_PATH;
 
 const SAMPLE_BODY = {
